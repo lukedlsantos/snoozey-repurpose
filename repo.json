@@ -1,0 +1,14 @@
+{
+  "name": "snoozey-repurpose",
+  "description": "Claude skill: turn one long video, call or article into a week of posts, and cut vertical clips from recordings.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "repurposing",
+    "video-editing",
+    "clips",
+    "content-creation",
+    "ffmpeg"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "{{Brand name}}",
+  "handle": "{{@handle}}",
+  "platforms": ["instagram"],
+  "site": "",
+  "outputs": "~/Documents/snoozey-social",
+  "never_name": [],
+  "fact_sources": [],
+  "look": {
+    "fonts": [],
+    "font": "system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "wordmark": "{{Brand name}}",
+    "colors": {
+      "bg": "#111111",
+      "text": "#ffffff",
+      "muted": "rgba(255,255,255,.6)",
+      "accent": "#ffcc4d",
+      "cover_bg": "#ffcc4d",
+      "cover_text": "#111111",
+      "cover_muted": "rgba(17,17,17,.62)",
+      "cover_accent": "#111111"
+    },
+    "theme_css": "",
+    "ornament": ""
+  }
+}
