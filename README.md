@@ -68,8 +68,6 @@ It never posts, schedules, follows, likes or messages anyone. Every skill ends i
 
 **Also**: [snoozey-reel-copy](https://github.com/lukedlsantos/snoozey-reel-copy), [reanimate-snoozey](https://github.com/lukedlsantos/reanimate-snoozey), [snoozey-humanizer](https://github.com/lukedlsantos/snoozey-humanizer)
 
-## Credits and licence
+## Licence
 
-Built on Jake Schincariol's MIT-licensed `instagram-agent-skill`. See `NOTICE.md`.
-
-MIT. See `LICENSE`.
+MIT. See `LICENSE` and `NOTICE.md`.
